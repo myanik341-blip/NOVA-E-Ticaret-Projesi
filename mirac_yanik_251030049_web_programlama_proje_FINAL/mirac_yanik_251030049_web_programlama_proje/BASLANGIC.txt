@@ -1,0 +1,14 @@
+NOVA PROJESI - BASLANGIC
+
+1) ZIP dosyasina sag tiklayip "Tumunu ayikla" sec.
+2) Ayiklanan mirac_yanik_251030049_web_programlama_proje klasorunu Visual Studio Code ile ac.
+3) Sol panelde index.html, css ve js klasorlerinin birlikte gorundugunu kontrol et.
+4) index.html dosyasina sag tikla -> Open with Live Server.
+5) Adres cubugunda .zip.29e degil, http://127.0.0.1:5500/index.html benzeri bir adres gorunmeli.
+
+ZIP'in icinden HTML dosyasina dogrudan tiklayarak acma. CSS ve JavaScript goreli dosya yollarinin
+calismasi icin projeyi once tamamen ayiklaman ve Live Server ile calistirman gerekir.
+
+Not: Urun fotograflari internetten (Unsplash) yuklenir. Fotoğraflar renkli görüntülenir;
+renk swatch'ları ürün kartına demo renk tonu uygular. Gerçek ürün kumaşını yapay zekâ ile
+piksel bazında ayırıp değiştiren bir görsel düzenleme değildir.
